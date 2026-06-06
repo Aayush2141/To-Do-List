@@ -1,0 +1,192 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: 'Inter', sans-serif;
+  background: #f4f4f5;
+  display: flex;
+  justify-content: center;
+  padding: 48px 16px;
+  min-height: 100vh;
+}
+
+.container {
+  background: #fff;
+  border-radius: 12px;
+  box-shadow: 0 2px 16px rgba(0, 0, 0, 0.08);
+  padding: 28px 24px;
+  width: 100%;
+  max-width: 460px;
+  height: fit-content;
+}
+
+h1 {
+  font-size: 20px;
+  font-weight: 600;
+  color: #111;
+  margin-bottom: 20px;
+}
+
+/* ---- Input Row ---- */
+.input-row {
+  display: flex;
+  gap: 8px;
+  margin-bottom: 16px;
+}
+
+.input-row input {
+  flex: 1;
+  padding: 9px 12px;
+  font-family: inherit;
+  font-size: 14px;
+  border: 1.5px solid #ddd;
+  border-radius: 6px;
+  outline: none;
+  color: #111;
+  background: #fafafa;
+}
+
+.input-row input:focus {
+  border-color: #6366f1;
+  background: #fff;
+}
+
+.input-row input::placeholder {
+  color: #aaa;
+}
+
+.input-row button {
+  padding: 9px 18px;
+  font-family: inherit;
+  font-size: 14px;
+  font-weight: 500;
+  background: #6366f1;
+  color: #fff;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+.input-row button:hover {
+  background: #4f46e5;
+}
+
+/* ---- Task List ---- */
+ul {
+  list-style: none;
+}
+
+li {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 11px 8px;
+  border-radius: 6px;
+  border-bottom: 1px solid #f0f0f0;
+  cursor: pointer;
+}
+
+li:last-child {
+  border-bottom: none;
+}
+
+li:hover {
+  background: #f9f9fb;
+}
+
+/* Custom circle checkbox */
+.check-circle {
+  width: 18px;
+  height: 18px;
+  border: 2px solid #ccc;
+  border-radius: 50%;
+  flex-shrink: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+li.done .check-circle {
+  background: #6366f1;
+  border-color: #6366f1;
+}
+
+.check-circle svg {
+  display: none;
+}
+
+li.done .check-circle svg {
+  display: block;
+}
+
+/* Task text */
+li span.task-text {
+  flex: 1;
+  font-size: 14px;
+  color: #222;
+}
+
+li.done span.task-text {
+  text-decoration: line-through;
+  color: #aaa;
+}
+
+/* Delete button */
+li button.del {
+  background: none;
+  border: none;
+  color: #ccc;
+  font-size: 15px;
+  cursor: pointer;
+  padding: 0 2px;
+  line-height: 1;
+  display: none;
+}
+
+li:hover button.del {
+  display: block;
+}
+
+li button.del:hover {
+  color: #ef4444;
+}
+
+/* ---- Empty message ---- */
+#emptyMsg {
+  font-size: 13px;
+  color: #bbb;
+  text-align: center;
+  padding: 20px 0 4px;
+}
+
+/* ---- Footer ---- */
+.footer {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding-top: 14px;
+  margin-top: 6px;
+  border-top: 1px solid #f0f0f0;
+}
+
+.footer span {
+  font-size: 12px;
+  color: #aaa;
+}
+
+.footer button {
+  font-family: inherit;
+  font-size: 12px;
+  color: #aaa;
+  background: none;
+  border: none;
+  cursor: pointer;
+  padding: 0;
+}
+
+.footer button:hover {
+  color: #ef4444;
+}
